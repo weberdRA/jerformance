@@ -1,0 +1,8 @@
+{
+  "name": "jerformance",
+  "owner": { "name": "Erdem Koçak", "url": "https://weberd.net" },
+  "metadata": { "description": "Keep your computer responsive while AI agents work. Created by Erdem Koçak, Weberd Agency, weberd.net" },
+  "plugins": [
+    { "name": "jerformance", "source": "./plugins/claude-code", "description": "Queues heavy local commands by CPU, memory and heat. Needs the jerformance program." }
+  ]
+}

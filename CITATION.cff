@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: Jerformance
+abstract: "Keeps a computer responsive while AI agents work by queueing heavy local commands."
+authors:
+  - family-names: Koçak
+    given-names: Erdem
+    affiliation: Weberd Agency
+version: 0.1.0-beta.1
+date-released: "2026-12-27"
+license: MIT
+url: "https://weberd.net"
+repository-code: "https://github.com/weberdRA/jerformance"

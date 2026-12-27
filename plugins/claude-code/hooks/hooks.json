@@ -1,0 +1,108 @@
+{
+  "description": "Jerformance. Created by Erdem Koçak, Weberd Agency, weberd.net",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 600
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PermissionDenied": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$HOME/.jerformance/bin/jerformance\"; [ -x \"$f\" ] || exit 0; exec \"$f\" hook claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -x \"$HOME/.jerformance/bin/jerformance\" ] || echo \"The jerformance plugin is active but its program is missing, so nothing is queued. Tell the user to run the install line from the Jerformance README.\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

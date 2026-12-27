@@ -1,0 +1,8 @@
+{
+  "name": "jerformance",
+  "version": "0.1.0-beta.1",
+  "description": "Keep your computer responsive while AI agents work. Created by Erdem Koçak, Weberd Agency, weberd.net",
+  "author": { "name": "Erdem Koçak", "url": "https://weberd.net" },
+  "license": "MIT",
+  "keywords": ["performance", "queue", "hooks"]
+}

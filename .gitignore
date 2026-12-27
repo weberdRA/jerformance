@@ -1,0 +1,7 @@
+/dist/
+/.research/
+/.claude/
+/.codex/
+*.exe
+*.log
+.env*
