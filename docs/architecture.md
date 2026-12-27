@@ -25,6 +25,7 @@ MCP client ──> mcp ──────┘       └──> sensors
 - Waiting jobs are served by age. A job that fits may pass an older one that does not fit yet, but may not take a place the older one could use.
 - A job's id comes from tool, session and call, so a repeated event counts once and a repeated release does nothing.
 - A process is identified by its number and start time, so a reused number is not mistaken for it.
+- Dev servers and other non-heavy background work stop counting after 45 seconds. Heavy background work counts until it ends.
 - An error inside Jerformance lets the command run. A sensor error is not treated as load.
 - Agents started with `jerformance run` hold no place, because their own commands need it.
 

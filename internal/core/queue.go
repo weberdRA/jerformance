@@ -66,7 +66,7 @@ const (
 	pollEvery    = 300 * time.Millisecond
 	seenEvery    = 3 * time.Second
 	waiterStale  = 15 * time.Second
-	serverWarmup = 45 * time.Second // afterwards a dev server no longer uses a slot
+	serverWarmup = 45 * time.Second // afterwards a dev server or other non-heavy background work no longer uses a slot
 	rampTime     = 8 * time.Second
 	HookLease    = 2 * time.Hour
 	bgLease      = 6 * time.Hour
@@ -382,7 +382,7 @@ func (e *Engine) Acquire(ctx context.Context, rq Request, maxWait time.Duration,
 
 func usage(st *state, now time.Time) (heavy, total, ramping int) {
 	for _, j := range st.Jobs {
-		if j.State == Waiting || j.Server && now.Sub(j.Started) > serverWarmup {
+		if j.State == Waiting || (j.Server || j.State == Background && j.Class != Heavy.String()) && now.Sub(j.Started) > serverWarmup {
 			continue
 		}
 		total++

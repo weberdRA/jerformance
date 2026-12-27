@@ -2,7 +2,9 @@
 
 **Keep your computer responsive while AI agents work.**
 
-Created by Erdem Koçak, Weberd Agency, [weberd.net](https://weberd.net) · [Türkçe](README.tr.md)
+Created by Erdem Koçak, Weberd Agency, [weberd.net](https://weberd.net)
+
+English · [Türkçe](README.tr.md) · [Français](README.fr.md) · [Español](README.es.md) · [中文](README.zh.md)
 
 You are working in Photoshop. Two coding agents start a build and a browser test at the same moment, and the computer stops responding. Jerformance puts heavy local commands from all your agents into one queue and starts them when the machine has room. Light commands such as `git status` are not queued.
 
@@ -90,7 +92,7 @@ This removes only what Jerformance added. Your later changes to those settings f
 
 ## Privacy
 
-No telemetry and no network access; only the install script downloads something. Commands, paths and code are never written to disk. The queue file holds a hashed job id, the tool's name and a general label such as "package install". Before each change to a settings file, a copy goes to `~/.jerformance/backups`; these copies contain whatever your settings contained.
+No telemetry and no network access; only the install script downloads something. Commands and code are never written to disk. The queue file holds a hashed job id, the tool's name and a general label such as "package install". While a Claude Code background job runs, it also holds the path of that job's output file, to notice its end; the entry goes away with the job. Before each change to a settings file, a copy goes to `~/.jerformance/backups`; these copies contain whatever your settings contained.
 
 ## Troubleshooting
 

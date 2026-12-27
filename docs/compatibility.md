@@ -8,7 +8,7 @@ Test levels:
 - **Shell**: the installed hook command was started through real shells with sample events.
 - **Sample**: sample events shaped after the documentation pass the contract tests.
 
-Only Claude Code has reached **Live**: in the Windows desktop app a build waited for a heavy job of another program, then ran once and freed its place. Failure, cancel, background and subagents were not tried live. "Last checked" is the date the documentation was read. Live and shell tests ran on Windows 11; macOS and Linux are covered by the CI workflow only.
+Only Claude Code has reached **Live**: in the Windows desktop app a build waited for a heavy job of another program, then ran once and freed its place. A failed command, a heavy background job and a subagent also freed their places. Cancel was not tried live. "Last checked" is the date the documentation was read. Live and shell tests ran on Windows 11; macOS and Linux are covered by the CI workflow only.
 
 | Tool | Interface | Connection | Install | Version seen | Test level | Limitation | Last checked | Source |
 |---|---|---|---|---|---|---|---|---|

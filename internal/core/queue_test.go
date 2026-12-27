@@ -343,3 +343,28 @@ func TestRunKeepsArgumentsAndExitCode(t *testing.T) {
 		t.Errorf("missing program gave %d", code)
 	}
 }
+
+// A watcher left running in one session must not slow every other session down.
+func TestOrdinaryBackgroundWorkStopsCountingHeavyDoesNot(t *testing.T) {
+	e := testEngine(t, 1, 2)
+	out := filepath.Join(e.Home, "out.txt")
+	os.WriteFile(out, []byte("working\n"), 0o600)
+	for id, c := range map[string]Class{"watch": Normal, "build": Heavy} {
+		if !try(e, rq(id, c)) {
+			t.Fatal("setup")
+		}
+		e.ToBackground(id, out)
+	}
+	if try(e, rq("n", Normal)) {
+		t.Fatal("both places should count at first")
+	}
+	old := e.Now
+	e.Now = func() time.Time { return old().Add(time.Minute) }
+	if !try(e, rq("n", Normal)) {
+		t.Fatal("ordinary background work still counts")
+	}
+	e.Finish("n")
+	if try(e, rq("h", Heavy)) {
+		t.Fatal("heavy background work must keep its place")
+	}
+}
