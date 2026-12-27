@@ -49,7 +49,7 @@ Run them in two terminals and look at `jerformance queue` in a third. If the com
 | `jerformance run -- <program>` | Any local program, including Aider | Tested with real processes |
 | MCP server | Any MCP client; advice only | Protocol tested; no client tested |
 
-Details for each tool: [docs/compatibility.md](docs/compatibility.md).
+Details for each tool: [docs/compatibility.md](docs/compatibility.md). Everything we know to be missing or unconfirmed: [docs/known-issues.md](docs/known-issues.md).
 
 ## What it does not do
 

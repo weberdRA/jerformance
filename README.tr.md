@@ -49,4 +49,4 @@ Komut bulunamazsa `~/.jerformance/bin/jerformance` yolunu kullan.
 - Süre maliyeti vardır: işlemciye yüklenen ölçümümüzde altı ağır işin toplam süresi iki katına çıktı, öndeki küçük işin en kötü gecikmesi ise 2.067 ms'den 4 ms'ye indi (tek dizüstü bilgisayar). Ayrıntı: [docs/benchmarks.md](docs/benchmarks.md).
 - Telemetri yoktur. Komutlar ve kodlar diske yazılmaz. Claude Code'un arka plan işi sürerken, bittiğini anlamak için çıktı dosyasının yolu sıra kaydında durur; iş bitince silinir.
 
-Araç tablosu: [docs/compatibility.md](docs/compatibility.md). Lisans: [MIT](LICENSE).
+Araç tablosu: [docs/compatibility.md](docs/compatibility.md). Bilinen hatalar ve eksikler: [docs/known-issues.md](docs/known-issues.md). Lisans: [MIT](LICENSE).
