@@ -9,4 +9,4 @@ First public version, a complete rewrite in Go of a private PowerShell script. T
 - One queue for all agents of a user, with four load levels and three profiles
 - Hook connections for 12 tools; Claude Code confirmed live, the others tested with sample events
 - `run`, `status`, `queue`, `doctor`, `benchmark`, a read-only MCP server and a skill for Claude Code, Codex and Gemini CLI
-- Installer with preview, backup and clean removal; replaces the old PowerShell hooks
+- Installer with preview, backup and complete removal, including the running program on Windows; replaces the old PowerShell hooks

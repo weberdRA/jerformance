@@ -209,3 +209,32 @@ func TestStateHoldsNoCommandsOrPaths(t *testing.T) {
 		}
 	}
 }
+
+// The user removes Jerformance with the installed program itself.
+func TestInstalledProgramRemovesItself(t *testing.T) {
+	w := build(t)
+	tmp := filepath.Join(w.home, "geçici & tmp")
+	os.MkdirAll(tmp, 0o700)
+	w.env = append(w.env, "TEMP="+tmp, "TMP="+tmp, "TMPDIR="+tmp)
+	os.MkdirAll(filepath.Join(w.home, ".claude"), 0o700)
+	if out, code := w.cmd("", w.exe, "install", "claude"); code != 0 {
+		t.Fatal(out)
+	}
+	bin := filepath.Join(w.home, ".jerformance", "bin", filepath.Base(w.exe))
+	if out, code := w.cmd("", bin, "uninstall", "--all", "--purge"); code != 0 || strings.Contains(out, "by hand") {
+		t.Fatalf("%d %s", code, out)
+	}
+	if _, err := os.Stat(filepath.Join(w.home, ".jerformance")); err == nil {
+		t.Error("program directory left behind")
+	}
+	for i := 0; ; i++ {
+		left, err := os.ReadDir(tmp)
+		if err == nil && len(left) == 0 {
+			break
+		}
+		if i > 100 {
+			t.Fatalf("temporary file left behind: %v", left)
+		}
+		time.Sleep(100 * time.Millisecond)
+	}
+}

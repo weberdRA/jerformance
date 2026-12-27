@@ -396,9 +396,9 @@ func purge(h string) {
 		os.Remove(filepath.Join(h, f))
 	}
 	os.Remove(bin + ".old")
-	if os.Remove(bin) != nil {
-		if _, err := os.Stat(bin); err == nil {
-			fmt.Printf("             %s is running and could not be deleted; delete it by hand\n", bin)
+	if err := os.Remove(bin); err != nil && !os.IsNotExist(err) {
+		if err := removeRunning(bin); err != nil {
+			fmt.Printf("             %s could not be deleted, delete it by hand: %v\n", bin, err)
 		}
 	}
 	os.Remove(filepath.Dir(bin))
