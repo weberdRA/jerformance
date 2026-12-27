@@ -11,7 +11,7 @@ As of 0.1.0-beta.1, 27 December 2026.
 - Claude Code: confirmed in the Windows desktop app. Cancelling a command, the terminal, IDE extensions and the plugin package were not tried live.
 - The MCP server: Claude Code connects to it, but its tools were not called from a real client.
 - macOS and Linux run in CI only.
-- The online install line was not tried. The Windows script was tried with local packages; the macOS and Linux script was only checked for syntax.
+- The online install line was tried on Windows only, from the published 0.1.0-beta.1 release: install, status and complete removal worked. The macOS and Linux script was only checked for syntax.
 
 ## Limits
 
