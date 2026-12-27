@@ -41,7 +41,7 @@ Komut bulunamazsa `~/.jerformance/bin/jerformance` yolunu kullan.
 
 ## Bilmen gerekenler
 
-- Araç bağlantıları belgelerden üretilen örnek olaylarla sınandı. **Hiçbiri henüz aracın canlı oturumunda doğrulanmadı.** `jerformance run` gerçek süreçlerle sınandı.
+- Araç bağlantıları belgelerden üretilen örnek olaylarla sınandı. Claude Code, Windows masaüstü uygulamasında canlı da doğrulandı. **Diğerleri henüz canlı doğrulanmadı.** `jerformance run` gerçek süreçlerle sınandı.
 - Başlamış programları durdurmaz; fan, BIOS ve güç ayarlarına dokunmaz. İzin sorularını onaylamaz.
 - Buluttaki işleri kontrol edemez. Bilgisayarın hiç donmayacağına söz veremez.
 - Süre maliyeti vardır: işlemciye yüklenen ölçümümüzde altı ağır işin toplam süresi iki katına çıktı, öndeki küçük işin en kötü gecikmesi ise 2.067 ms'den 4 ms'ye indi (tek dizüstü bilgisayar). Ayrıntı: [docs/benchmarks.md](docs/benchmarks.md).

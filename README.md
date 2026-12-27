@@ -43,7 +43,7 @@ Run them in two terminals and look at `jerformance queue` in a third. If the com
 
 | Connection | Tools | Evidence so far |
 |---|---|---|
-| Hooks, automatic | Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot CLI and VS Code, Antigravity, Devin/Windsurf, Kiro, Cline CLI (not Windows), OpenCode, Kilo Code | Sample events built from each tool's documentation. **Not yet confirmed in a live session of any of these tools.** |
+| Hooks, automatic | Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot CLI and VS Code, Antigravity, Devin/Windsurf, Kiro, Cline CLI (not Windows), OpenCode, Kilo Code | Sample events built from each tool's documentation. Claude Code was also confirmed in a live desktop session on Windows. **The others are not yet confirmed live.** |
 | `jerformance run -- <program>` | Any local program, including Aider | Tested with real processes |
 | MCP server | Any MCP client; advice only | Protocol tested; no client tested |
 

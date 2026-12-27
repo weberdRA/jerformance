@@ -85,7 +85,7 @@ func envHome(env, rel, file string) func(string) string {
 // Targets returns every tool with a documented hook configuration.
 func Targets() []Target {
 	return []Target{
-		{Name: "claude", Title: "Claude Code", Exes: []string{"claude"}, Dirs: []string{".claude"}, Evidence: "simulated",
+		{Name: "claude", Title: "Claude Code", Exes: []string{"claude"}, Dirs: []string{".claude"}, Evidence: "tested",
 			Note: "Terminal, desktop app and IDE extensions read the same user settings.",
 			file: envHome("CLAUDE_CONFIG_DIR", ".claude", "settings.json"), base: "{\n}\n",
 			entries: func(bin string) []entry {

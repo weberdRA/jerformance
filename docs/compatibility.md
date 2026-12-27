@@ -8,11 +8,11 @@ Test levels:
 - **Shell**: the installed hook command was started through real shells with sample events.
 - **Sample**: sample events shaped after the documentation pass the contract tests.
 
-No tool has reached **Live** yet. "Last checked" is the date the documentation was read. All tests so far ran on Windows 11; macOS and Linux are covered by the CI workflow only.
+Only Claude Code has reached **Live**: in the Windows desktop app a build waited for a heavy job of another program, then ran once and freed its place. Failure, cancel, background and subagents were not tried live. "Last checked" is the date the documentation was read. Live and shell tests ran on Windows 11; macOS and Linux are covered by the CI workflow only.
 
 | Tool | Interface | Connection | Install | Version seen | Test level | Limitation | Last checked | Source |
 |---|---|---|---|---|---|---|---|---|
-| Claude Code | terminal, desktop, IDE | user hooks or plugin | `install claude` | 2.1.296 | Shell | Background end detection relies on an undocumented field | 2026-12-27 | [hooks](https://code.claude.com/docs/en/hooks) |
+| Claude Code | terminal, desktop, IDE | user hooks or plugin | `install claude` | 2.1.296 | Live (desktop) | Background end detection relies on an undocumented field | 2026-12-27 | [hooks](https://code.claude.com/docs/en/hooks) |
 | Codex | CLI, app | user hooks | `install codex` | 0.154.0 | Shell | User must approve hooks with `/hooks`; IDE extension unconfirmed | 2026-12-27 | [hooks](https://learn.chatgpt.com/docs/hooks) |
 | Gemini CLI | terminal | user hooks | `install gemini` | not installed | Shell | No call id: two identical commands at once count as one | 2026-12-27 | [hooks](https://geminicli.com/docs/hooks/) |
 | Cursor | editor, CLI | user hooks | `install cursor` | not installed | Sample | Cursor's documentation now redirects elsewhere | 2026-12-27 | [hooks](https://cursor.com/docs/agent/hooks) |
